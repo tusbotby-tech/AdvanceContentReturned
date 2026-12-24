@@ -7,6 +7,7 @@ currently being supported with security updates.
 
 | Version | Supported              |
 | ------- | ---------------------- |
+| > 6.0   | :Released_mark:        |
 | 5.1.x   | :white_check_mark: fix |
 | 5.0.x   | :x: bug again          |
 | 4.0.x   | :white_check_mark: fix |
